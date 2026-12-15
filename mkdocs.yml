@@ -1,0 +1,122 @@
+site_name: Machine Learning — From Foundations to Research Frontiers
+site_description: A self-contained machine learning course from first principles to research-scientist level, with ML for physics, mathematics, chemistry, biology, informatics and security.
+site_author: Gokaran Shukla
+repo_url: https://github.com/Gokaran-Shukla/ml-full-course
+repo_name: Gokaran-Shukla/ml-full-course
+edit_uri: edit/main/docs/
+copyright: Copyright &copy; 2026 Gokaran Shukla — MIT License
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - scheme: slate
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - footnotes
+  - tables
+  - def_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - Syllabus & learning paths: syllabus.md
+  - How to use this course: how-to-use.md
+  - "Part I — Foundations":
+      - "1. Python & scientific computing": chapters/01-python-scientific-computing.md
+      - "2. Linear algebra for ML": chapters/02-linear-algebra.md
+      - "3. Calculus & the geometry of optimisation": chapters/03-calculus.md
+      - "4. Probability & statistics": chapters/04-probability-statistics.md
+      - "5. Information theory": chapters/05-information-theory.md
+      - "6. Optimisation algorithms": chapters/06-optimization-algorithms.md
+  - "Part II — Classical machine learning":
+      - "7. The learning problem": chapters/07-learning-problem.md
+      - "8. Linear regression & regularisation": chapters/08-linear-regression.md
+      - "9. Linear classification & GLMs": chapters/09-linear-classification.md
+      - "10. Kernel methods & SVMs": chapters/10-kernels-svm.md
+      - "11. Trees, ensembles & boosting": chapters/11-trees-ensembles.md
+      - "12. Clustering, mixtures & EM": chapters/12-clustering-em.md
+      - "13. Dimensionality reduction": chapters/13-dimensionality-reduction.md
+      - "14. Bayesian inference & graphical models": chapters/14-bayesian-inference.md
+      - "15. Gaussian processes & Bayesian optimisation": chapters/15-gaussian-processes.md
+  - "Part III — Deep learning":
+      - "16. Neural networks & backpropagation": chapters/16-neural-networks.md
+      - "17. Training deep networks": chapters/17-training-deep-networks.md
+      - "18. Convolutional networks": chapters/18-cnns.md
+      - "19. Recurrent & sequence models": chapters/19-sequence-models.md
+      - "20. Attention & transformers": chapters/20-transformers.md
+      - "21. Graph & geometric deep learning": chapters/21-geometric-deep-learning.md
+      - "22. VAEs & normalising flows": chapters/22-vae-flows.md
+      - "23. GANs, diffusion & flow matching": chapters/23-gans-diffusion.md
+      - "24. Self-supervised learning": chapters/24-self-supervised.md
+      - "25. Reinforcement learning": chapters/25-reinforcement-learning.md
+  - "Part IV — Advanced & research-level ML":
+      - "26. Large language models": chapters/26-llms.md
+      - "27. Statistical learning theory": chapters/27-learning-theory.md
+      - "28. Deep learning theory": chapters/28-deep-learning-theory.md
+      - "29. Causal inference & causal ML": chapters/29-causal-ml.md
+      - "30. Uncertainty, calibration & conformal prediction": chapters/30-uncertainty.md
+      - "31. Interpretability": chapters/31-interpretability.md
+      - "32. ML systems & MLOps": chapters/32-ml-systems.md
+      - "33. How to do and publish ML research": chapters/33-research-methodology.md
+  - "Part V — ML for physics":
+      - "34. Physics-informed ML & neural operators": chapters/34-physics-informed-ml.md
+      - "35. Neural quantum states": chapters/35-neural-quantum-states.md
+      - "36. ML for condensed matter & materials": chapters/36-ml-materials.md
+      - "37. ML in statistical, particle & astro physics": chapters/37-ml-statphys-hep.md
+  - "Part VI — ML for mathematics":
+      - "38. ML for mathematics & scientific computing": chapters/38-ml-for-mathematics.md
+  - "Part VII — ML for chemistry":
+      - "39. Molecular machine learning": chapters/39-molecular-ml.md
+      - "40. Generative chemistry & reactions": chapters/40-generative-chemistry.md
+  - "Part VIII — ML for biology & medicine":
+      - "41. Genomics & bioinformatics": chapters/41-genomics.md
+      - "42. Proteins: structure, language & design": chapters/42-proteins.md
+      - "43. Medical & health ML": chapters/43-medical-ml.md
+  - "Part IX — ML for informatics":
+      - "44. NLP, retrieval, recommenders & time series": chapters/44-informatics.md
+  - "Part X — Security & ML":
+      - "45. Adversarial machine learning": chapters/45-adversarial-ml.md
+      - "46. Privacy-preserving ML": chapters/46-privacy-ml.md
+      - "47. Poisoning, backdoors & LLM security": chapters/47-poisoning-llm-security.md
+      - "48. ML for cybersecurity": chapters/48-ml-for-cybersecurity.md
+  - "Part XI — Capstones":
+      - "49. Capstone research projects": chapters/49-capstones.md
+  - Appendices:
+      - "A. Mathematical reference": appendices/a-math-reference.md
+      - "B. Notation & glossary": appendices/b-glossary.md
+      - "C. Environment setup": appendices/c-setup.md
