@@ -1,0 +1,11 @@
+# Site
+mkdocs-material>=9.5
+# Core labs (every chapter's NumPy code runs with these)
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+# Deep-learning labs (Parts III onward)
+torch>=2.2
+# Optional, per chapter (see each chapter's lab header)
+# torch-geometric, rdkit, pennylane, jax, transformers, datasets
