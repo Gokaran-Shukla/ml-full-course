@@ -1,5 +1,7 @@
 # Machine Learning — From Foundations to Research Frontiers
 
+**🌐 Website: <https://gokaran-shukla.github.io/ml-full-course/>**
+
 A complete, self-contained machine learning course: from Python and linear algebra to the open problems people are publishing on now, with tracks for physics, mathematics, chemistry, biology and medicine, informatics, and security.
 
 **49 chapters in 11 parts, plus three appendices.** Every chapter contains full derivations, one runnable code lab, worked problems, a quiz with single-answer and multiple-answer questions (each answer explained line by line), two or three challenging projects, and a research-frontier table of open problems with a line of attack and target venues.
@@ -7,6 +9,8 @@ A complete, self-contained machine learning course: from Python and linear algeb
 ---
 
 ## Read it
+
+**Read online:** **<https://gokaran-shukla.github.io/ml-full-course/>** — the full course website, with search, rendered equations and chapter navigation.
 
 The course is written as a [MkDocs](https://www.mkdocs.org/) site. To read it locally:
 
