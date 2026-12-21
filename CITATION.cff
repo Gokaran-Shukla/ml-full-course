@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Machine Learning — From Foundations to Research Frontiers"
+abstract: "A complete, self-contained machine learning course: from Python and linear algebra to the open problems people are publishing on now, with tracks for physics, mathematics, chemistry, biology and medicine, informatics, and security. 49 chapters in 11 parts, plus three appendices."
+authors:
+  - family-names: Shukla
+    given-names: Gokaran
+    orcid: "https://orcid.org/0000-0001-9332-3332"
+repository-code: "https://github.com/Gokaran-Shukla/ml-full-course"
+url: "https://gokaran-shukla.github.io/ml-full-course/"
+license: MIT

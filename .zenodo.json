@@ -1,0 +1,24 @@
+{
+  "title": "Machine Learning — From Foundations to Research Frontiers",
+  "upload_type": "lesson",
+  "description": "A complete, self-contained machine learning course: from Python and linear algebra to the open problems people are publishing on now, with tracks for physics, mathematics, chemistry, biology and medicine, informatics, and security. 49 chapters in 11 parts, plus three appendices.",
+  "creators": [
+    {
+      "name": "Shukla, Gokaran",
+      "orcid": "0000-0001-9332-3332",
+    }
+  ],
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Gokaran-Shukla/ml-full-course",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://gokaran-shukla.github.io/ml-full-course/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
