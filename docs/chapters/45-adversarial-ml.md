@@ -1,5 +1,7 @@
 # Chapter 45 — Adversarial robustness
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. State a threat model precisely — perturbation set, attacker knowledge, query budget, goal — and refuse robustness claims that do not.
     2. Derive FGSM and PGD as solutions to a constrained maximisation, and implement them from scratch.

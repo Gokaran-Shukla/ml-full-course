@@ -1,5 +1,7 @@
 # Chapter 34 — Physics-informed ML and neural operators
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Formulate physics-informed neural networks (PINNs) for forward and inverse PDE problems, and explain their failure modes with the NTK.
     2. Impose constraints exactly (hard boundary conditions, conserved quantities) rather than as penalties.

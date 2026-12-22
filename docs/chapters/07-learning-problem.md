@@ -1,5 +1,7 @@
 # Chapter 7 — The learning problem
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Formalise supervised learning as risk minimisation and distinguish true, empirical and test risk.
     2. Prove the bias–variance decomposition and use it to reason about model complexity.

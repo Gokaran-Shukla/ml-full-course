@@ -1,5 +1,7 @@
 # Chapter 49 — Capstones: from course to publication
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Turn a research interest into a falsifiable claim with a pre-specified evaluation.
     2. Run a project to a publishable standard: baselines, ablations, error bars, artefacts.

@@ -1,5 +1,7 @@
 # Chapter 44 — Search, recommendation, forecasting and ML for code
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Derive BM25 from term statistics, build dense retrieval with dual encoders, and combine them; evaluate with nDCG, recall and MRR.
     2. Make retrieval fast with approximate nearest neighbours (IVF, HNSW, product quantisation) and quantify the recall you trade for speed.

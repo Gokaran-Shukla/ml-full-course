@@ -1,5 +1,7 @@
 # Chapter 30 — Uncertainty, calibration and conformal prediction
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Separate aleatoric from epistemic uncertainty and derive the law-of-total-variance decomposition used by ensembles.
     2. Build uncertainty estimates with deep ensembles, MC dropout and the Laplace approximation, and know their failure modes.

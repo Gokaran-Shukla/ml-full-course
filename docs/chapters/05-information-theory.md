@@ -1,5 +1,7 @@
 # Chapter 5 — Information theory for machine learning
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Define and compute entropy, cross-entropy, KL divergence and mutual information.
     2. Prove Gibbs' inequality and the data-processing inequality.

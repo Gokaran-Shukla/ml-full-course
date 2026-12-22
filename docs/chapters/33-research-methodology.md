@@ -1,5 +1,7 @@
 # Chapter 33 — How to do and publish ML research
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Find and sharpen research problems worth solving, and judge novelty against the literature.
     2. Design experiments with strong baselines, ablations, proper splits and enough seeds, and analyse them with correct statistics (confidence intervals, paired tests, multiple-comparison corrections).

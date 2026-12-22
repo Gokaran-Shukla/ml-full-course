@@ -1,5 +1,7 @@
 # Chapter 17 — Training deep networks in practice
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Derive Xavier and He initialisation from variance propagation.
     2. Explain vanishing/exploding gradients and why residual connections and normalisation fix them.

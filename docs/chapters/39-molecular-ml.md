@@ -1,5 +1,7 @@
 # Chapter 39 — Molecular machine learning
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Represent molecules as strings (SMILES, SELFIES), graphs, fingerprints and 3D geometries, and know what each representation preserves and loses.
     2. Implement circular (Morgan/ECFP-style) fingerprints from the Weisfeiler–Lehman relabelling and prove their permutation invariance.

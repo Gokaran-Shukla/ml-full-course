@@ -1,5 +1,7 @@
 # Chapter 8 — Linear regression and regularisation
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Derive ordinary least squares three ways (calculus, geometry, maximum likelihood) and prove the Gauss–Markov theorem.
     2. Derive ridge regression, its SVD form, and its shrinkage and Bayesian interpretations.

@@ -1,5 +1,7 @@
 # Chapter 23 — GANs, diffusion models and flow matching
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Derive the GAN optimal discriminator and show the generator minimises a Jensen–Shannon divergence; explain mode collapse and Wasserstein GANs.
     2. Derive the DDPM forward process in closed form, the noise-prediction loss, and its link to denoising score matching and Tweedie's formula.

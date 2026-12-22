@@ -1,5 +1,7 @@
 # Chapter 48 — Machine learning for cybersecurity
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Compute the base rate arithmetic that decides whether a detector is deployable, and express targets as false positives per analyst-hour.
     2. Build malware and intrusion detectors with splits and metrics that survive contact with production: temporal splits, realistic class ratios, AUT.

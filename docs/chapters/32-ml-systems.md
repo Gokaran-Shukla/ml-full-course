@@ -1,5 +1,7 @@
 # Chapter 32 — ML systems and MLOps
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Estimate memory and compute for training and inference from first principles (parameters, optimiser states, activations, FLOPs).
     2. Reason about hardware limits with the roofline model and arithmetic intensity.

@@ -1,5 +1,7 @@
 # Chapter 28 — Deep learning theory
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Derive the neural tangent kernel (NTK), compute it in closed form for a two-layer ReLU network, and prove that wide networks train like kernel regression.
     2. Distinguish the lazy (kernel) regime from the feature-learning (mean-field / $\mu$P) regime and explain why parameterisation matters.

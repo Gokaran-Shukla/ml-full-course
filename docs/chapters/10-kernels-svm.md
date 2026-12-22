@@ -1,5 +1,7 @@
 # Chapter 10 — Kernel methods and support vector machines
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Derive the hard- and soft-margin SVM and its dual via Lagrangian duality and KKT conditions.
     2. Explain the kernel trick, Mercer's condition and reproducing-kernel Hilbert spaces.

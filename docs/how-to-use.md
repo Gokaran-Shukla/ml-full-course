@@ -1,5 +1,7 @@
 # How to use this course
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 ## The chapter template
 
 Each chapter is written so that you **never need another document** to follow it. Every claim used later is derived in the text, and every quiz answer is explained line by line.

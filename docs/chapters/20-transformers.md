@@ -1,5 +1,7 @@
 # Chapter 20 — Attention and transformers
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Derive scaled dot-product attention, including the $1/\sqrt{d_k}$ factor, and its gradient.
     2. Build multi-head self-attention, the transformer block (pre-norm), and causal masking, with shapes and costs.

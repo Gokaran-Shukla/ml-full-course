@@ -1,5 +1,7 @@
 # Chapter 14 — Bayesian inference and probabilistic programming
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Write down a Bayesian model, derive conjugate posteriors and posterior predictives line by line.
     2. Explain the evidence (marginal likelihood) and Bayesian model comparison, including the automatic Occam factor.

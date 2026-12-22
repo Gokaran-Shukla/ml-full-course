@@ -1,5 +1,7 @@
 # Chapter 27 — Statistical learning theory
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. State the PAC framework and prove generalisation bounds for finite hypothesis classes (realisable and agnostic).
     2. Define VC dimension, compute it for simple classes, and state the fundamental theorem of statistical learning and Sauer's lemma (with proof).

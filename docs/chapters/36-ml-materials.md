@@ -1,5 +1,7 @@
 # Chapter 36 — ML for condensed matter and materials
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Derive the locality ansatz for machine-learned interatomic potentials (MLIPs) and build invariant descriptors (symmetry functions, SOAP, ACE) with their completeness properties.
     2. Explain equivariant message-passing potentials (NequIP, MACE), training on energies, forces and stresses, and why forces must be gradients of an energy.

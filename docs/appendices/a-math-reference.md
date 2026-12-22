@@ -1,5 +1,7 @@
 # Appendix A — Mathematical reference
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 Everything here is used somewhere in the course. Each entry is stated so it can be applied, with the derivation either sketched or pointed to the chapter that proves it.
 
 ---

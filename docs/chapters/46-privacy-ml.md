@@ -1,5 +1,7 @@
 # Chapter 46 — Privacy-preserving machine learning
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Describe what a trained model leaks about its training data, and measure it with an attack whose metric is worst-case, not average-case.
     2. State differential privacy exactly, and prove the Gaussian mechanism, post-processing invariance and group privacy.

@@ -1,5 +1,7 @@
 # Appendix B — Notation and glossary
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 ## B.1 Notation
 
 | Symbol | Meaning |

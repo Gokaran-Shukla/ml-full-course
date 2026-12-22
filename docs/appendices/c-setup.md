@@ -1,5 +1,7 @@
 # Appendix C — Environment setup
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 Every code lab in this course runs on a laptop with CPU only, using NumPy, SciPy, scikit-learn and Matplotlib. Nothing in the main text requires a GPU, a cluster, or a download. Where a chapter points at real data (EMBER, QM9, CIFAR-10), that is in a project, not in the lab.
 
 ---

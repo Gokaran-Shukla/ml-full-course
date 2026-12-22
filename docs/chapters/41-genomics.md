@@ -1,5 +1,7 @@
 # Chapter 41 — Genomics, regulatory DNA and single-cell biology
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Translate the biology you need — genes, regulation, chromatin, RNA-seq, single-cell assays, variants — into learning problems with well-posed inputs and labels.
     2. Derive the position weight matrix log-odds score, show that scanning it *is* a convolution with max-pooling, and train a filter that recovers a planted motif.

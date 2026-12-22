@@ -1,5 +1,7 @@
 # Chapter 4 — Probability and statistics
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Manipulate random variables, expectations, variances and covariances, including conditional expectation.
     2. Derive marginals and conditionals of multivariate Gaussians.

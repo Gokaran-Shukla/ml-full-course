@@ -1,5 +1,7 @@
 # Chapter 1 — Python and scientific computing for ML
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     After this chapter you can:
 

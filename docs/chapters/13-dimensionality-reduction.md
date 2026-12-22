@@ -1,5 +1,7 @@
 # Chapter 13 — Dimensionality reduction and manifold learning
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Derive PCA from both the maximum-variance and minimum-reconstruction-error views and compute it by SVD.
     2. Derive probabilistic PCA and its maximum-likelihood solution.

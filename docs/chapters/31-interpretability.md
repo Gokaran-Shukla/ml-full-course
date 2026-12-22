@@ -1,5 +1,7 @@
 # Chapter 31 — Interpretability and explainability
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Distinguish intrinsic from post-hoc, local from global, and attribution from mechanistic explanations, and state what each can and cannot show.
     2. Derive integrated gradients and prove its completeness axiom; explain the failure of plain gradients (saturation).

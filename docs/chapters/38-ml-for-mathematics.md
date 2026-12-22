@@ -1,5 +1,7 @@
 # Chapter 38 — ML for mathematics and scientific computing
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Derive the adjoint method for neural ODEs and differentiable simulators, and implement it with constant memory in the number of steps.
     2. Explain how ML accelerates numerical methods (learned solvers, preconditioners, multigrid, surrogates) while keeping guarantees.

@@ -1,5 +1,7 @@
 # Chapter 12 — Clustering, mixture models and the EM algorithm
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Derive k-means as coordinate descent and prove it converges.
     2. Formulate Gaussian mixture models and derive the EM algorithm from the evidence lower bound (ELBO).

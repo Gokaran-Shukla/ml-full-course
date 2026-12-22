@@ -1,5 +1,7 @@
 # Chapter 42 — Proteins: structure, function and design
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Read a protein problem as a learning problem: sequence, MSA, structure, function, and the datasets and splits each demands.
     2. Derive why *direct* couplings (inverse covariance) and not correlations identify contacts, and implement contact prediction from coevolution.

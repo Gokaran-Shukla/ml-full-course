@@ -1,5 +1,7 @@
 # Chapter 26 — Large language models
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Explain tokenisation (BPE), the next-token objective, perplexity, and the compute accounting of pre-training.
     2. Derive compute-optimal model/data allocation from a parametric scaling law.

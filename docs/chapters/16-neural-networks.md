@@ -1,5 +1,7 @@
 # Chapter 16 — Neural networks and backpropagation
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Write a multilayer perceptron as a composition of affine maps and non-linearities, with shapes.
     2. Derive backpropagation for an MLP with softmax cross-entropy, line by line, and implement it from scratch.

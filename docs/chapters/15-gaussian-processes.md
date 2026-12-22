@@ -1,5 +1,7 @@
 # Chapter 15 — Gaussian processes and Bayesian optimisation
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Define a Gaussian process and derive the GP regression posterior from Gaussian conditioning, line by line.
     2. Derive the log marginal likelihood and its gradient, and fit kernel hyperparameters.

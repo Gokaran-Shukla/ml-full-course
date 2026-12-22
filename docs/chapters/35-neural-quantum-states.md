@@ -1,5 +1,7 @@
 # Chapter 35 — Neural quantum states
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Prove the variational principle and derive the variational Monte Carlo (VMC) estimator, including the zero-variance property of the local energy.
     2. Derive the RBM wavefunction by marginalising hidden units, and know autoregressive, convolutional, transformer and fermionic (Slater–Jastrow, backflow, FermiNet) ansätze.

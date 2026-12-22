@@ -1,5 +1,7 @@
 # Chapter 40 — Generative chemistry and reaction prediction
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. State what a molecular generator must deliver: validity, novelty, diversity, synthesisability and *distribution* fidelity, and measure each.
     2. Build autoregressive string generators and make them valid by construction with grammar-constrained decoding.

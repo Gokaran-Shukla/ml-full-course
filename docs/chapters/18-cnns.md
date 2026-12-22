@@ -1,5 +1,7 @@
 # Chapter 18 — Convolutional networks
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Define discrete convolution/cross-correlation, compute output shapes, parameters and receptive fields.
     2. Prove translation equivariance of convolution and explain how pooling gives approximate invariance.

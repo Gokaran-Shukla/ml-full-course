@@ -1,5 +1,7 @@
 # Chapter 22 — Variational autoencoders and normalising flows
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Derive the VAE objective (ELBO) for a deep latent-variable model, including the closed-form Gaussian KL and the reparameterised gradient.
     2. Explain posterior collapse, the β-VAE trade-off and the importance-weighted bound, and prove that IWAE is tighter.

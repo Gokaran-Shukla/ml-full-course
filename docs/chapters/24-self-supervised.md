@@ -1,5 +1,7 @@
 # Chapter 24 — Self-supervised and representation learning
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Explain pretext tasks, contrastive, non-contrastive and masked-modelling objectives, and evaluate representations properly (linear probe, k-NN, fine-tuning, few-shot).
     2. Derive InfoNCE and prove it lower-bounds mutual information with a ceiling of $\log K$.

@@ -1,5 +1,7 @@
 # Machine Learning — From Foundations to Research Frontiers
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 A complete, self-contained machine learning course: from Python and linear algebra to the open problems people are publishing on now, with four science tracks (physics, mathematics, chemistry, biology and medicine), an informatics track, and a security track.
 
 It is written for one purpose: to take a reader who can write a Python loop and leave them able to find a real open problem, attack it, and publish the result in a serious venue.

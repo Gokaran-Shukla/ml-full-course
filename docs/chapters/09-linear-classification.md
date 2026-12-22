@@ -1,5 +1,7 @@
 # Chapter 9 — Linear classification and generalised linear models
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Derive logistic and softmax regression from maximum likelihood, including their gradients and Hessians.
     2. Train them with gradient methods and Newton/IRLS.

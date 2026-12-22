@@ -1,5 +1,7 @@
 # Chapter 43 — Clinical and health machine learning
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Frame a clinical question as a learning problem with an explicit intended use, population, prediction time and action.
     2. Evaluate with the measures clinicians and regulators accept: PPV at the real prevalence, calibration, decision curves, and time-to-event metrics.

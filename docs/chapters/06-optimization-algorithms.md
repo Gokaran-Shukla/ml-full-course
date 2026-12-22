@@ -1,5 +1,7 @@
 # Chapter 6 — Optimisation algorithms
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Prove convergence rates of gradient descent for smooth convex and strongly convex functions.
     2. Analyse stochastic gradient descent and explain the role of step size, batch size and noise.

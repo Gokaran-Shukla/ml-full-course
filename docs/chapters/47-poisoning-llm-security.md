@@ -1,5 +1,7 @@
 # Chapter 47 — Poisoning, backdoors and the security of language models
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Classify training-time attacks — availability poisoning, targeted poisoning, backdoors, supply-chain compromise — and say what each needs from the attacker.
     2. Implant a backdoor and measure it with the right pair of numbers, then run and evade a detection defence.

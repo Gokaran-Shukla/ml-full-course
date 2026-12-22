@@ -1,5 +1,7 @@
 # Chapter 2 — Linear algebra for machine learning
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Work fluently with vector spaces, norms, inner products and orthogonal projections.
     2. Prove the spectral theorem for real symmetric matrices and use it to analyse quadratic forms.

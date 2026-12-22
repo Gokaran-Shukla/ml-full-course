@@ -1,5 +1,7 @@
 # Chapter 25 — Reinforcement learning
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Formalise sequential decisions as MDPs and derive the Bellman expectation and optimality equations.
     2. Prove the Bellman operator is a $\gamma$-contraction and hence that value iteration converges; prove the policy improvement theorem.

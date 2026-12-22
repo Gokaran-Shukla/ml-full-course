@@ -1,5 +1,7 @@
 # Chapter 3 — Calculus and the geometry of optimisation
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Compute gradients, Jacobians and Hessians, and use multivariate Taylor expansions.
     2. Apply the chain rule as a product of Jacobians, the mathematical core of backpropagation.

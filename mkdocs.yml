@@ -1,6 +1,7 @@
 site_name: Machine Learning — From Foundations to Research Frontiers
 site_description: A self-contained machine learning course from first principles to research-scientist level, with ML for physics, mathematics, chemistry, biology, informatics and security.
 site_author: Gokaran Shukla
+site_url: https://gokaran-shukla.github.io/ml-full-course/
 repo_url: https://github.com/Gokaran-Shukla/ml-full-course
 repo_name: Gokaran-Shukla/ml-full-course
 edit_uri: edit/main/docs/

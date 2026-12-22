@@ -1,5 +1,7 @@
 # Chapter 21 — Geometric deep learning: graphs, sets and symmetry
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Formalise invariance and equivariance with group actions; state the DeepSets characterisation of permutation-invariant functions.
     2. Write message-passing neural networks (GCN, GraphSAGE, GAT, GIN) and prove their permutation equivariance.

@@ -1,5 +1,7 @@
 # Syllabus and learning paths
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 This course runs from "I can write a Python loop" to "I can find an open problem, attack it, and publish the result in a top venue". It has **49 chapters in 11 parts** plus three appendices. Every chapter follows the same template, described in [How to use this course](how-to-use.md):
 
 1. learning outcomes and prerequisites,

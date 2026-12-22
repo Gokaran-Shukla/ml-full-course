@@ -1,5 +1,7 @@
 # Chapter 37 — ML in statistical, particle and astrophysics
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Detect phases and phase transitions with unsupervised (PCA, autoencoders) and supervised/confusion methods, and interpret what the models learn.
     2. Explain the analogy and the differences between the renormalisation group and deep learning, and use ML to accelerate Monte Carlo sampling.

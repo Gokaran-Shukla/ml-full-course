@@ -1,5 +1,7 @@
 # Chapter 11 — Decision trees, ensembles and boosting
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Grow and prune decision trees using impurity criteria, and explain their bias and variance.
     2. Prove the variance-reduction formula for averaging correlated predictors and explain random forests.

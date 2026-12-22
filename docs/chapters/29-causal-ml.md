@@ -1,5 +1,7 @@
 # Chapter 29 — Causal inference and causal ML
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Define causal effects with potential outcomes and state the assumptions (consistency, exchangeability, positivity) under which they are identifiable.
     2. Read causal DAGs: d-separation, confounders, colliders, mediators; apply the back-door criterion and know the three rules of do-calculus.

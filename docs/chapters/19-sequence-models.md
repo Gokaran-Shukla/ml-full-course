@@ -1,5 +1,7 @@
 # Chapter 19 — Sequence models: RNNs, LSTMs and state-space models
 
+Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
+
 !!! abstract "Learning outcomes"
     1. Write recurrent networks as dynamical systems and derive backpropagation through time (BPTT).
     2. Prove why plain RNN gradients vanish or explode, and show how LSTM/GRU gating creates a gradient highway.
