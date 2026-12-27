@@ -13,7 +13,7 @@ It is written for one purpose: to take a reader who can write a Python loop and 
 
 ## What is here
 
-**49 chapters in 11 parts, plus three appendices.** Every chapter has the same shape:
+**54 chapters in 12 parts, plus three appendices.** Every chapter has the same shape:
 
 * **Theory with complete derivations.** Every result used later is proved here, line by line. You should not need another document open.
 * **One runnable code lab**, NumPy, SciPy and scikit-learn only, that runs on a laptop in minutes — followed by a paragraph that interprets the numbers the code actually printed, including the ones that disappoint.
@@ -22,11 +22,15 @@ It is written for one purpose: to take a reader who can write a Python loop and 
 * **Two or three challenging projects**, sized for real work rather than an afternoon.
 * **A research frontier table**: open problems, a concrete line of attack for each, and the venues where such work appears.
 
-The last chapter is twelve capstone projects, each with a claim to establish, an evaluation protocol, failure modes and target venues — and a statistics harness for reporting results the way a reviewer expects.
+Chapter 49 is twelve capstone projects, each with a claim to establish, an evaluation protocol, failure modes and target venues — and a statistics harness for reporting results the way a reviewer expects.
 
 ---
 
-## The eleven parts
+<!-- books -->
+
+---
+
+## The twelve parts
 
 | Part | Chapters | What you get |
 |---|---|---|
@@ -41,6 +45,7 @@ The last chapter is twelve capstone projects, each with a claim to establish, an
 | **IX — ML for informatics** | 44 | NLP, retrieval, recommendation and forecasting |
 | **X — Security and ML** | 45–48 | Adversarial robustness, privacy, poisoning and LLM security, machine learning for cybersecurity |
 | **XI — Capstones** | 49 | Twelve research projects, and how to report them |
+| **XII — More from the books** | 50–54 | Smooth curves and additive models, survival analysis and multiple testing, hidden states over time, online learning and bandits, working with real data |
 
 ---
 

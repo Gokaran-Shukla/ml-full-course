@@ -1,0 +1,8 @@
+This course merges {books} standard books on machine learning into one path. For {mapped} of them, the chapters ({chapters} in all) are listed below. Open one to see the sections that teach its main topics here. The other {topic} (MacKay and Barber) are merged by topic.
+
+**Why these twenty?** Each has its own job. *ISLP*, *Mathematics for Machine Learning* and *Géron* are the friendliest start. *Bishop*, *Murphy* and *ESL* are the great references for classical machine learning. *Goodfellow and others*, *Prince* and *Dive into Deep Learning* teach deep learning. *Shalev-Shwartz and Ben-David* and *Mohri and others* prove why it works. *Sutton and Barto*, *Rasmussen and Williams*, *Hamilton* and *Peters and others* are the books for one subject each. *MacKay* and *Barber* give the probabilistic view, and *Kuhn and Johnson* and *Huyen* the practice.
+
+**How the merging works.** Many books treat the same topic. Here there is *one* chapter for it, and it ends with the section **Twenty books, one chapter**: what they agree on, what each one adds, and where they differ. What several books cover but this course lacked has chapters of its own: smooth curves and additive models, survival analysis and multiple testing, hidden states over time, online learning and bandits, and work with real data (Chapters 50 to 54).
+
+!!! note "What this page is, and what it isn't"
+    The mapping follows the tables of contents of the editions named and covers the main topics of each chapter, not every page. In another edition the numbers can differ. The text, labs and problems here are original. Nothing is copied from the books, and they remain worth reading. Most of them can be read free of charge.

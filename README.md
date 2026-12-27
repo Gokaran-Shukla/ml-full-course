@@ -4,7 +4,7 @@
 
 A complete, self-contained machine learning course: from Python and linear algebra to the open problems people are publishing on now, with tracks for physics, mathematics, chemistry, biology and medicine, informatics, and security.
 
-**49 chapters in 11 parts, plus three appendices.** Every chapter contains full derivations, one runnable code lab, worked problems, a quiz with single-answer and multiple-answer questions (each answer explained line by line), two or three challenging projects, and a research-frontier table of open problems with a line of attack and target venues.
+**54 chapters in 12 parts, plus three appendices.** Every chapter contains full derivations, one runnable code lab, worked problems, a quiz with single-answer and multiple-answer questions (each answer explained line by line), two or three challenging projects, and a research-frontier table of open problems with a line of attack and target venues.
 
 ---
 
@@ -53,7 +53,16 @@ Each lab seeds its own generator, so results reproduce run to run. The "What you
 | IX — ML for informatics | 44 | NLP, retrieval, recommendation, forecasting |
 | X — Security and ML | 45–48 | adversarial robustness, privacy-preserving ML, poisoning and LLM security, ML for cybersecurity |
 | XI — Capstones | 49 | twelve research projects with protocols, failure modes and venues |
+| XII — More from the books | 50–54 | smooth curves and additive models, survival analysis and multiple testing, hidden states over time, online learning and bandits, working with real data |
 | Appendices | A–C | mathematical reference, notation and glossary, environment setup |
+
+---
+
+## Twenty books, one course
+
+The course merges what twenty standard books teach, chapter by chapter: Bishop, Murphy (both volumes), *ISLP*, *ESL*, Géron, Goodfellow and others, Prince, *Dive into Deep Learning*, Sutton and Barto, Shalev-Shwartz and Ben-David, Mohri and others, MacKay, Barber, *Mathematics for Machine Learning*, Rasmussen and Williams, Hamilton, Peters and others, Huyen, and Kuhn and Johnson. Each chapter begins in plain words and ends with a comparison: what the books agree on, what each one adds, and where they differ. The [book map](https://gokaran-shukla.github.io/ml-full-course/book-map/) shows where each of their chapters is taught, and the [glossary](https://gokaran-shukla.github.io/ml-full-course/glossary/) explains the words.
+
+The texts are original. The books were used through their tables of contents, and nothing is copied from them. The sources of this layer are plain files in `course/`, added to the pages by `tools/mkbook.py`.
 
 ---
 

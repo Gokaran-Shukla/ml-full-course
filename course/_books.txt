@@ -1,0 +1,295 @@
+= prml | Bishop, PRML | Pattern Recognition and Machine Learning | Christopher M. Bishop | 2006 | the Bayesian view of classical machine learning, with every derivation. | free https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/
+1 | Introduction | 4.1 5.1 7.1
+2 | Probability Distributions | 4.2 5.5 14.2
+3 | Linear Models for Regression | 8.1 8.4 8.5
+4 | Linear Models for Classification | 9.1 9.2 9.4
+5 | Neural Networks | 16.1 16.2 17.4
+6 | Kernel Methods | 10.2 15.2
+7 | Sparse Kernel Machines | 10.1
+8 | Graphical Models | 14.1 29.3
+9 | Mixture Models and EM | 12.1 12.2 12.3
+10 | Approximate Inference | 14.6
+11 | Sampling Methods | 14.5
+12 | Continuous Latent Variables | 13.1 13.2 13.3
+13 | Sequential Data | 52.2 52.3 52.4
+14 | Combining Models | 11.1 11.3
+= pml1 | Murphy, Introduction | Probabilistic Machine Learning: An Introduction | Kevin P. Murphy | 2022 | one modern volume that covers nearly everything, with code for each figure. | free https://probml.github.io/pml-book/book1.html
+1 | Introduction | 7.1
+2 | Probability: Univariate Models | 4.1 4.2
+3 | Probability: Multivariate Models | 4.2
+4 | Statistics | 4.4 4.5
+5 | Decision Theory | 7.4 30.5
+6 | Information Theory | 5.1 5.2 5.4
+7 | Linear Algebra | 2.2 2.4 2.5
+8 | Optimization | 6.1 6.2 6.5
+9 | Linear Discriminant Analysis | 9.4
+10 | Logistic Regression | 9.1 9.2
+11 | Linear Regression | 8.1 8.2 8.3
+12 | Generalized Linear Models | 9.3
+13 | Neural Networks for Tabular Data | 16.1 16.2
+14 | Neural Networks for Images | 18.1 18.4
+15 | Neural Networks for Sequences | 19.1 20.2
+16 | Exemplar-based Methods | 1.6 50.3
+17 | Kernel Methods | 10.2 15.2
+18 | Trees, Forests, Bagging, and Boosting | 11.1 11.2 11.3
+19 | Learning with Fewer Labeled Examples | 24.1 24.2
+20 | Dimensionality Reduction | 13.1 13.4 13.5
+21 | Clustering | 12.1 12.4
+22 | Recommender Systems | 44.3
+23 | Graph Embeddings | 21.3
+= pml2 | Murphy, Advanced Topics | Probabilistic Machine Learning: Advanced Topics | Kevin P. Murphy | 2023 | the map of current research, chapter by chapter. | free https://probml.github.io/pml-book/book2.html
+5 | Information theory | 5.3 5.4
+8 | Gaussian filtering and smoothing | 52.3
+9 | Message passing algorithms | 14.1 52.2
+10 | Variational inference | 14.6
+11 | Monte Carlo methods | 14.5
+12 | Markov chain Monte Carlo | 14.5
+13 | Sequential Monte Carlo | 52.4
+17 | Bayesian neural networks | 30.2
+18 | Gaussian processes | 15.2 15.5
+19 | Beyond the iid assumption | 43.3 45.1
+21 | Variational autoencoders | 22.2 22.3
+23 | Normalizing flows | 22.4
+25 | Diffusion models | 23.2 23.3
+26 | Generative adversarial networks | 23.1
+29 | State-space models | 52.1 19.6
+32 | Representation learning | 24.2 24.4
+33 | Interpretability | 31.1 31.3
+34 | Decision making under uncertainty | 53.4 15.6
+35 | Reinforcement learning | 25.1 25.4
+36 | Causality | 29.2 29.3
+= islp | ISLP | An Introduction to Statistical Learning with Applications in Python | Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani and Jonathan Taylor | 2023 | the friendliest start, with a lab after each chapter. | free https://www.statlearning.com/
+1 | Introduction | 7.1
+2 | Statistical Learning | 7.1 7.2
+3 | Linear Regression | 8.1
+4 | Classification | 9.1 9.4
+5 | Resampling Methods | 7.3 4.5
+6 | Linear Model Selection and Regularization | 8.2 8.3
+7 | Moving Beyond Linearity | 50.1 50.2 50.4
+8 | Tree-Based Methods | 11.1 11.2 11.3
+9 | Support Vector Machines | 10.1 10.2
+10 | Deep Learning | 16.1 18.1 19.1
+11 | Survival Analysis and Censored Data | 51.1 51.2 51.3
+12 | Unsupervised Learning | 13.1 12.1 12.4
+13 | Multiple Testing | 51.4
+= esl | ESL | The Elements of Statistical Learning | Trevor Hastie, Robert Tibshirani and Jerome Friedman | 2nd edition, 2009 | the statistical theory behind smoothing, trees and boosting. | free https://hastie.su.domains/ElemStatLearn/
+2 | Overview of Supervised Learning | 7.1 7.2
+3 | Linear Methods for Regression | 8.1 8.2 8.3
+4 | Linear Methods for Classification | 9.1 9.4 9.5
+5 | Basis Expansions and Regularization | 50.1 50.2
+6 | Kernel Smoothing Methods | 50.3
+7 | Model Assessment and Selection | 7.2 7.3
+8 | Model Inference and Averaging | 4.5 12.3
+9 | Additive Models, Trees, and Related Methods | 50.4 11.1
+10 | Boosting and Additive Trees | 11.3 11.4
+11 | Neural Networks | 16.1 16.2
+12 | Support Vector Machines and Flexible Discriminants | 10.1 10.2
+13 | Prototype Methods and Nearest-Neighbors | 1.6 50.3
+14 | Unsupervised Learning | 12.1 13.1 13.4 54.6
+15 | Random Forests | 11.2
+16 | Ensemble Learning | 11.3
+17 | Undirected Graphical Models | 14.1
+18 | High-Dimensional Problems | 8.3 51.4
+= geron | Géron, Hands-On | Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow | Aurélien Géron | 3rd edition, 2022 | a complete project from raw data to a deployed model. | https://www.oreilly.com/library/view/hands-on-machine-learning/9781098125967/
+1 | The Machine Learning Landscape | 7.1
+2 | End-to-End Machine Learning Project | 54.1 54.2 54.3
+3 | Classification | 7.4
+4 | Training Models | 6.1 8.2 9.1
+5 | Support Vector Machines | 10.1
+6 | Decision Trees | 11.1
+7 | Ensemble Learning and Random Forests | 11.2 11.3
+8 | Dimensionality Reduction | 13.1 13.4
+9 | Unsupervised Learning Techniques | 12.1 12.2 54.5
+10 | Introduction to Artificial Neural Networks with Keras | 16.1
+11 | Training Deep Neural Networks | 17.1 17.3 17.4
+12 | Custom Models and Training with TensorFlow | 16.3
+13 | Loading and Preprocessing Data with TensorFlow | 54.3
+14 | Deep Computer Vision Using Convolutional Neural Networks | 18.1 18.4
+15 | Processing Sequences Using RNNs and CNNs | 19.1 19.4 44.4
+16 | Natural Language Processing with RNNs and Attention | 19.5 20.1
+17 | Autoencoders, GANs, and Diffusion Models | 13.5 23.1 23.2
+18 | Reinforcement Learning | 25.1 25.4
+19 | Training and Deploying TensorFlow Models at Scale | 32.5 32.6
+= dl | Goodfellow and others | Deep Learning | Ian Goodfellow, Yoshua Bengio and Aaron Courville | 2016 | the foundations of deep learning in one careful book. | free https://www.deeplearningbook.org/
+2 | Linear Algebra | 2.1 2.4 2.5
+3 | Probability and Information Theory | 4.1 4.2 5.1
+4 | Numerical Computation | 1.3 3.5 2.7
+5 | Machine Learning Basics | 7.1 7.2 4.4
+6 | Deep Feedforward Networks | 16.1 16.2 16.4
+7 | Regularization for Deep Learning | 17.4
+8 | Optimization for Training Deep Models | 6.2 6.4 17.5
+9 | Convolutional Networks | 18.1 18.3
+10 | Sequence Modeling: Recurrent and Recursive Nets | 19.1 19.2 19.4
+11 | Practical Methodology | 17.6
+12 | Applications | 18.5 44.1
+13 | Linear Factor Models | 13.2 13.3
+14 | Autoencoders | 13.5
+15 | Representation Learning | 24.1
+16 | Structured Probabilistic Models for Deep Learning | 14.1
+17 | Monte Carlo Methods | 14.5
+19 | Approximate Inference | 14.6
+20 | Deep Generative Models | 22.1 23.1
+= udl | Prince, UDL | Understanding Deep Learning | Simon J. D. Prince | 2023 | the clearest pictures of what networks do. | free https://udlbook.github.io/udlbook/
+1 | Introduction | 7.1
+2 | Supervised learning | 7.1
+3 | Shallow neural networks | 16.1 16.4
+4 | Deep neural networks | 16.4
+5 | Loss functions | 4.4 9.2
+6 | Fitting models | 6.1 6.2 6.4
+7 | Gradients and initialization | 16.2 17.1
+8 | Measuring performance | 7.2 28.4
+9 | Regularization | 17.4 28.3
+10 | Convolutional networks | 18.1 18.4
+11 | Residual networks | 17.2 17.3
+12 | Transformers | 20.1 20.2 20.5
+13 | Graph neural networks | 21.3 21.6
+14 | Unsupervised learning | 22.1
+15 | Generative Adversarial Networks | 23.1
+16 | Normalizing flows | 22.4
+17 | Variational autoencoders | 22.2
+18 | Diffusion models | 23.2 23.4
+19 | Reinforcement learning | 25.2 25.4
+20 | Why does deep learning work? | 28.4 28.5
+21 | Deep learning and ethics | 43.4 47.4
+= d2l | Dive into Deep Learning | Dive into Deep Learning | Aston Zhang, Zachary C. Lipton, Mu Li and Alexander J. Smola | 2023 | deep learning as runnable notebooks. | free https://d2l.ai/
+2 | Preliminaries | 1.1 2.6 3.1
+3 | Linear Neural Networks for Regression | 8.1 6.2
+4 | Linear Neural Networks for Classification | 9.2
+5 | Multilayer Perceptrons | 16.1 17.1 17.4
+7 | Convolutional Neural Networks | 18.1 18.2
+8 | Modern Convolutional Neural Networks | 18.4 17.2 17.3
+9 | Recurrent Neural Networks | 19.1 19.2
+10 | Modern Recurrent Neural Networks | 19.4 19.5
+11 | Attention Mechanisms and Transformers | 20.1 20.2 20.3
+12 | Optimization Algorithms | 6.1 6.3 6.4
+13 | Computational Performance | 32.4 32.5
+14 | Computer Vision | 18.5
+15 | Natural Language Processing: Pretraining | 44.1 24.4
+16 | Natural Language Processing: Applications | 44.1
+17 | Reinforcement Learning | 25.2 25.3
+18 | Gaussian Processes | 15.1 15.2 15.3
+19 | Hyperparameter Optimization | 15.6 53.4
+20 | Generative Adversarial Networks | 23.1
+21 | Recommender Systems | 44.3
+= rl | Sutton and Barto | Reinforcement Learning: An Introduction | Richard S. Sutton and Andrew G. Barto | 2nd edition, 2018 | learning by trial and error, from the people who shaped the field. | free http://incompleteideas.net/book/the-book-2nd.html
+1 | Introduction | 25.1
+2 | Multi-armed Bandits | 53.4
+3 | Finite Markov Decision Processes | 25.1
+4 | Dynamic Programming | 25.2
+5 | Monte Carlo Methods | 25.3 53.5
+6 | Temporal-Difference Learning | 25.3
+7 | n-step Bootstrapping | 25.3
+8 | Planning and Learning with Tabular Methods | 25.5
+9 | On-policy Prediction with Approximation | 25.3
+10 | On-policy Control with Approximation | 25.3
+11 | Off-policy Methods with Approximation | 25.3
+13 | Policy Gradient Methods | 25.4
+16 | Applications and Case Studies | 25.5
+17 | Frontiers | 25.5
+= ssbd | Shalev-Shwartz and Ben-David | Understanding Machine Learning: From Theory to Algorithms | Shai Shalev-Shwartz and Shai Ben-David | 2014 | why learning works, with proofs that a student can follow. | free https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/
+2 | A Gentle Start | 27.1 27.2
+3 | A Formal Learning Model | 27.1
+4 | Learning via Uniform Convergence | 27.2
+5 | The Bias-Complexity Tradeoff | 27.6 7.2
+6 | The VC-Dimension | 27.3
+9 | Linear Predictors | 9.5 8.1
+10 | Boosting | 11.3
+11 | Model Selection and Validation | 7.3
+12 | Convex Learning Problems | 3.4
+13 | Regularization and Stability | 27.6 8.2
+14 | Stochastic Gradient Descent | 6.2 53.3
+15 | Support Vector Machines | 10.1
+16 | Kernel Methods | 10.2 10.3
+18 | Decision Trees | 11.1
+19 | Nearest Neighbor | 1.6 50.3
+20 | Neural Networks | 16.4
+21 | Online Learning | 53.1 53.2 53.3
+22 | Clustering | 12.1 12.4
+23 | Dimensionality Reduction | 13.1
+24 | Generative Models | 9.4 12.3
+26 | Rademacher Complexities | 27.4
+31 | PAC-Bayes | 27.5
+= mrt | Mohri and others | Foundations of Machine Learning | Mehryar Mohri, Afshin Rostamizadeh and Ameet Talwalkar | 2nd edition, 2018 | sharp bounds for the algorithms that people use. | free https://cs.nyu.edu/~mohri/mlbook/
+2 | The PAC Learning Framework | 27.1 27.2
+3 | Rademacher Complexity and VC-Dimension | 27.3 27.4
+4 | Model Selection | 7.3
+5 | Support Vector Machines | 10.1
+6 | Kernel Methods | 10.2 10.3
+7 | Boosting | 11.3
+8 | On-Line Learning | 53.1 53.2 9.5
+9 | Multi-Class Classification | 9.2
+11 | Regression | 8.2 10.2
+12 | Maximum Entropy Models | 5.5
+14 | Algorithmic Stability | 27.6
+15 | Dimensionality Reduction | 13.1 13.4
+17 | Reinforcement Learning | 25.1 25.2
+= mackay | MacKay | Information Theory, Inference, and Learning Algorithms | David J. C. MacKay | 2003 | information and inference as one subject, with wit. | free https://www.inference.org.uk/mackay/itila/
+= barber | Barber | Bayesian Reasoning and Machine Learning | David Barber | 2012 | graphical models from the first page. | free http://web4.cs.ucl.ac.uk/staff/D.Barber/pmwiki/pmwiki.php?n=Brml.Online
+= mml | Mathematics for ML | Mathematics for Machine Learning | Marc Peter Deisenroth, A. Aldo Faisal and Cheng Soon Ong | 2020 | exactly the mathematics that you need, and four examples of its use. | free https://mml-book.com
+1 | Introduction and Motivation | 7.1
+2 | Linear Algebra | 2.1 2.2
+3 | Analytic Geometry | 2.1 2.3
+4 | Matrix Decompositions | 2.4 2.5
+5 | Vector Calculus | 3.1 3.2 2.6
+6 | Probability and Distributions | 4.1 4.2
+7 | Continuous Optimization | 3.4 3.5 6.1
+8 | When Models Meet Data | 7.1 4.4
+9 | Linear Regression | 8.1 8.4
+10 | Dimensionality Reduction with Principal Component Analysis | 13.1
+11 | Density Estimation with Gaussian Mixture Models | 12.2 12.3
+12 | Classification with Support Vector Machines | 10.1
+= gpml | Rasmussen and Williams | Gaussian Processes for Machine Learning | Carl Edward Rasmussen and Christopher K. I. Williams | 2006 | everything about Gaussian processes. | free https://gaussianprocess.org/gpml/
+1 | Introduction | 15.1
+2 | Regression | 15.2
+3 | Classification | 15.5
+4 | Covariance Functions | 15.4
+5 | Model Selection and Adaptation of Hyperparameters | 15.3
+6 | Relationships between GPs and Other Models | 10.3 50.2
+7 | Theoretical Perspectives | 28.1
+8 | Approximation Methods for Large Datasets | 15.5 10.5
+9 | Further Issues and Conclusions | 15.4
+= grl | Hamilton | Graph Representation Learning | William L. Hamilton | 2020 | networks on graphs in 150 pages. | free https://www.cs.mcgill.ca/~wlh/grl_book/
+1 | Introduction | 21.3
+2 | Background and Traditional Approaches | 21.4 39.2
+3 | Neighborhood Reconstruction Methods | 21.6
+4 | Multi-Relational Data and Knowledge Graphs | 21.6
+5 | The Graph Neural Network Model | 21.3
+6 | Graph Neural Networks in Practice | 21.6
+7 | Theoretical Motivations | 21.4
+9 | Deep Generative Models | 40.4
+= causal | Peters and others | Elements of Causal Inference | Jonas Peters, Dominik Janzing and Bernhard Schölkopf | 2017 | causality for people who come from machine learning. | free https://mitpress.mit.edu/9780262037310/elements-of-causal-inference/
+1 | Statistical and Causal Models | 29.1
+2 | Assumptions for Causal Inference | 29.2 29.3
+3 | Cause-Effect Models | 29.3
+4 | Learning Cause-Effect Models | 29.5
+5 | Connections to Machine Learning, I | 29.6
+6 | Multivariate Causal Models | 29.3 29.4
+7 | Learning Multivariate Causal Models | 29.5
+8 | Connections to Machine Learning, II | 29.6
+9 | Hidden Variables | 29.4
+10 | Time Series | 29.5
+= dmls | Huyen | Designing Machine Learning Systems | Chip Huyen | 2022 | what happens after the notebook: data, deployment, monitoring. | https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/
+1 | Overview of Machine Learning Systems | 32.6
+2 | Introduction to Machine Learning Systems Design | 33.1 32.6
+3 | Data Engineering Fundamentals | 54.1
+4 | Training Data | 54.4 24.1
+5 | Feature Engineering | 54.2 54.3
+6 | Model Development and Offline Evaluation | 33.2 7.4
+7 | Model Deployment and Prediction Service | 32.6
+8 | Data Distribution Shifts and Monitoring | 43.6 48.3
+9 | Continual Learning and Test in Production | 53.4 53.5
+10 | Infrastructure and Tooling for MLOps | 32.6
+11 | The Human Side of Machine Learning | 43.4
+= fes | Kuhn and Johnson | Feature Engineering and Selection | Max Kuhn and Kjell Johnson | 2019 | turning raw columns into useful ones, with honest validation. | free http://www.feat.engineering/
+1 | Introduction | 54.1
+2 | Illustrative Example: Predicting Risk of Ischemic Stroke | 43.1
+3 | A Review of the Predictive Modeling Process | 7.3 7.4
+4 | Exploratory Visualizations | 54.1
+5 | Encoding Categorical Predictors | 54.3
+6 | Engineering Numeric Predictors | 54.1 8.5
+7 | Detecting Interaction Effects | 50.4
+8 | Handling Missing Data | 54.2
+9 | Working with Profile Data | 44.4
+10 | Feature Selection Overview | 8.3
+11 | Greedy Search Methods | 8.3
+12 | Global Search Methods | 8.3

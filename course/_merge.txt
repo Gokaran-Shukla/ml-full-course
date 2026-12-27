@@ -1,0 +1,666 @@
+@ 01
+plain: A cook with a sharp knife and a tidy kitchen works faster than one with ten recipes. This chapter sharpens the knife: arrays, random numbers, and the traps of computer arithmetic.
+can: replace loops by operations on whole arrays
+can: predict the shape of a result before you run the code
+can: write a small classifier with nothing but NumPy
+words: vectorisation, broadcasting, floating point, numerical stability, random seed
+all: Learn the array way of thinking first. It pays off in every later chapter.
+geron | shows the tools inside a real project, from the download to the final table.
+d2l | teaches the same operations for tensors, with a notebook for each.
+dl | explains rounding, overflow and the stable softmax in its short chapter on numerics.
+islp | gives the gentlest introduction to Python, for readers from statistics.
+differ: The practical books start with a library, the theoretical ones assume that you know it. Do this chapter with the keyboard, not with a pencil.
+@ 02
+plain: A table of numbers can be seen as a machine that turns, stretches and squashes space. Linear algebra tells you which directions survive and which are lost.
+can: see a matrix as a movement of space
+can: find the best approximation of a table by a simpler one
+can: differentiate expressions with matrices
+words: norm, projection, eigenvalue, singular value decomposition, condition number, orthogonal
+all: Projections and the singular value decomposition carry most of machine learning.
+mml | builds everything from zero and always says what it is for.
+pml1 | is the best reference: a long chapter with all the identities.
+dl | needs only twenty pages, and derives PCA at the end.
+prml | keeps the matrix identities in an appendix and uses them everywhere.
+differ: *Mathematics for Machine Learning* explains, the others remind you. If the four subspaces are new to you, start with it.
+@ 03
+plain: You stand on a hill in the fog and want to go down. The slope under your feet is all that you know. Calculus is the art of using it.
+can: calculate gradients with the chain rule
+can: check a gradient numerically
+can: solve a problem with constraints by Lagrange multipliers
+words: gradient, chain rule, Hessian, convex, Lagrange multiplier
+all: The chain rule, written with matrices, is all of backpropagation.
+mml | gives vector calculus a chapter of its own, up to gradients of matrices.
+dl | connects curvature with the difficulties of training.
+ssbd | explains why convex problems can be learned.
+pml1 | treats optimality conditions together with the algorithms.
+differ: Some write the gradient as a row, others as a column. Check the convention before you copy a formula. This course uses columns.
+@ 04
+plain: Probability asks what data a given world will produce. Statistics turns the question round: which world produced these data?
+can: work with averages, variances and bell curves
+can: estimate parameters by maximum likelihood
+can: say how sure a result is, with the bootstrap
+words: random variable, expectation, covariance, Gaussian, maximum likelihood, confidence interval, bootstrap, hypothesis test
+all: A model is a distribution, and learning is estimating it.
+prml | derives the Gaussian from all sides, and is the classic source for its conditional form.
+pml1 | gives probability and statistics three full chapters, with modern examples.
+mml | is the shortest route to what you need.
+mackay | teaches by puzzles, and shows why priors can't be avoided.
+barber | writes everything as a graph from the beginning.
+differ: Bishop and MacKay think as Bayesians, *ESL* as frequentists, Murphy shows both. For a start the difference hardly matters. With little data it does.
+@ 05
+plain: The message "the sun rose" is worth nothing, "the bridge has collapsed" is worth a lot. Information is surprise, and it can be measured in bits.
+can: calculate entropy and cross-entropy
+can: explain why cross-entropy is the right loss for classification
+can: choose between the two directions of the KL divergence
+words: entropy, cross-entropy, KL divergence, mutual information
+all: Maximising the likelihood is the same as minimising the KL divergence to the data.
+mackay | is the book for this subject: coding, inference and learning as one story.
+prml | has a short, clear section in its first chapter.
+pml1 | adds mutual information and its uses for learning.
+pml2 | goes on to variational bounds.
+dl | says exactly as much as deep learning needs.
+differ: MacKay begins with communication, the others with distributions. His way takes longer and stays in the memory.
+@ 06
+plain: Training is walking downhill. This chapter compares ways of walking: small steps, a heavy ball, steps that adapt to the ground, and jumps that use the curvature.
+can: prove that gradient descent converges on a bowl
+can: explain what momentum and Adam do
+can: read a loss curve and correct the learning rate
+words: gradient descent, stochastic gradient descent, learning rate, momentum, optimiser, batch, condition number
+all: Noisy steps with a well-chosen length beat exact steps that take too long.
+d2l | shows each optimiser as code and as a path on a surface.
+dl | explains why deep networks are hard to train, and what helps.
+ssbd | proves the rates for convex problems.
+udl | has the clearest pictures of momentum and Adam.
+mml | covers constrained problems and duality.
+differ: The theory books prove statements about convex functions. The deep-learning books report what works when nothing is convex. You need both.
+@ 07
+plain: A pupil who learns the answers by heart shines in the practice test and fails in the exam. A model does the same. So the exam questions must stay secret until the end.
+can: explain bias and variance with a picture
+can: estimate the error of a model honestly
+can: choose a measure that suits the purpose
+words: supervised learning, loss function, overfitting, underfitting, cross-validation, validation set, data leakage, precision, recall, ROC curve
+all: The error on new data is what counts, and you must not touch the test set while you make choices.
+islp | explains bias, variance and cross-validation more simply than anyone else.
+esl | shows the wrong and the right way to do cross-validation. Those two pages have saved many papers.
+fes | makes honest validation its main subject.
+geron | walks through the measures for classification with one data set.
+udl | adds the modern view with double descent.
+differ: *ESL* speaks of expected errors, Géron of a validation set. With little data repeat the split, with a lot one split is enough.
+@ 08
+plain: Draw the best line through a cloud of points. Then ask: how much do I trust the line, and what if there are more columns than points?
+can: derive least squares in three ways
+can: explain why shrinking the weights helps
+can: let the lasso choose the columns
+words: linear regression, least squares, ridge regression, lasso, regularisation, basis function, projection
+all: Linear regression is the test bed: every idea of machine learning can be seen on it first.
+islp | starts from questions about data and explains each number of the output.
+esl | is the reference for ridge, lasso and their geometry.
+prml | gives the Bayesian version, with the evidence for choosing the model.
+mml | shows the projection behind the formula.
+fes | asks which columns should be there at all.
+differ: Statisticians want to know whether a coefficient is real, engineers whether the prediction is good. The same formula serves both, but the diagnostics differ.
+@ 09
+plain: Is this mail spam? A weighted sum of hints gives a score, and a soft step turns the score into a probability.
+can: derive logistic regression and train it with Newton's method
+can: extend it to many classes with the softmax
+can: choose a suitable model for counts or rates
+words: classification, logistic regression, softmax, sigmoid, cross-entropy
+all: The logistic loss is convex, so the best weights can be found.
+pml1 | is the most complete: logistic regression, discriminant analysis and generalised linear models have chapters of their own.
+prml | compares generative and discriminative models carefully.
+esl | explains discriminant analysis as projection.
+islp | shows on examples when each method wins.
+mrt | proves bounds for many classes.
+differ: Generative models say how the data arose and need fewer examples. Discriminative ones only draw the border and make fewer mistakes with many examples.
+@ 10
+plain: Two groups can't be separated by a straight line? Lift them into a higher space where they can. The trick is that you never have to go there yourself.
+can: derive the support vector machine and its dual problem
+can: build new kernels from old ones
+can: explain why a kernel method needs one weight per example
+words: support vector machine, margin, kernel, kernel trick, representer theorem, Lagrange multiplier
+all: Only inner products matter, and a kernel supplies them.
+prml | derives kernels and support vectors step by step.
+esl | places them among other flexible methods.
+mrt | gives the margin theory: why a wide street generalises.
+ssbd | is the shortest correct account.
+gpml | shows the Bayesian twin, the Gaussian process.
+differ: *ESL* sees a penalty in a space of functions, Mohri a margin, Rasmussen a prior. It's the same mathematics with three stories.
+@ 11
+plain: A tree asks simple questions. One tree is easily fooled. Hundreds of them, each trained a little differently, are hard to beat on tables of data.
+can: explain how a tree chooses its questions
+can: say why averaging trees helps, and why adding them helps in another way
+can: train boosted trees and tune the three settings that matter
+words: decision tree, random forest, bagging, boosting, ensemble
+all: Bagging reduces variance, boosting reduces bias.
+esl | is by the inventors of much of it, and derives boosting as gradient descent on functions.
+islp | is the easiest introduction, with clear pictures.
+geron | shows the settings in practice.
+ssbd | proves that weak learners can be made strong.
+pml1 | brings the picture up to date with the fast libraries.
+differ: The theory of boosting comes in two versions: margins (Mohri, Shalev-Shwartz) and additive models (*ESL*). For practice the second one is more useful.
+@ 12
+plain: Tip a box of buttons on the table. You sort them into heaps without anybody telling you what the heaps are. That's clustering, and the hard question is: how many heaps?
+can: run and explain k-means
+can: derive EM for a mixture of bell curves
+can: check whether a clustering means anything
+words: clustering, EM algorithm, latent variable, likelihood
+all: Guess the labels, fit the groups, repeat.
+prml | has the classic chapter: k-means as a limit of the mixture model, and EM in general.
+mml | goes through the same derivation in small steps.
+geron | shows clustering as a tool for images and for cleaning data.
+ssbd | is honest about theory: no method can have all the properties that you want.
+mackay | shows how the maximum likelihood of a mixture can explode.
+differ: Machine-learning books present the algorithms. *ISLP* adds the warning that clusters appear even in pure noise. Take that to heart.
+@ 13
+plain: A shadow on the wall shows a three-dimensional object in two dimensions. Turn the object until the shadow says as much as possible.
+can: derive PCA in two ways
+can: choose between linear and neighbour-preserving maps
+can: read a t-SNE picture without fooling yourself
+words: dimensionality reduction, principal component analysis, singular value decomposition, latent variable, autoencoder
+all: The directions of largest variance are the best linear summary.
+prml | gives PCA a probabilistic model, and then extends it.
+mml | takes a whole chapter for PCA from several sides.
+esl | covers the widest range: factor analysis, ICA, multidimensional scaling.
+pml1 | explains the modern neighbour embeddings.
+dl | shows that a linear autoencoder is PCA.
+differ: PCA answers a precise question. t-SNE and UMAP make pictures for people; distances between the clusters in them mean little.
+@ 14
+plain: Don't choose *one* explanation. Keep all of them, and weigh each by how well it fits. The difficulty is only to calculate it.
+can: update a belief with data by hand
+can: draw samples with Metropolis and with Hamiltonian Monte Carlo
+can: approximate a posterior by variational inference
+words: Bayesian inference, prior, posterior, Bayes' theorem, Markov chain Monte Carlo, variational inference
+all: The posterior is always "likelihood times prior". Everything else is about computing it.
+prml | is the standard text for variational and sampling methods.
+barber | explains graphical models with the most care.
+mackay | gives the best feeling for why sampling in many dimensions is hard.
+pml2 | is the most complete and most recent.
+dl | tells what of this survives in deep learning.
+differ: Bishop prefers variational methods, MacKay sampling. Today probabilistic programs do both, and you check one with the other.
+@ 15
+plain: Imagine all smooth curves at once. Every measured point throws out those that miss it. What is left shows the prediction, and how uncertain it is.
+can: derive the Gaussian-process prediction from the conditional bell curve
+can: express knowledge about a function as a kernel
+can: let the model propose the next experiment
+words: Gaussian process, kernel, uncertainty, Bayesian optimisation, covariance
+all: A kernel and a few matrix operations give a prediction with an error bar.
+gpml | is the book of the field, free and still unsurpassed.
+prml | derives the same formulas from linear regression.
+d2l | goes from the prior to code in three short sections.
+pml2 | adds the scalable versions.
+differ: Rasmussen and Williams treat the kernel as a modelling language. The others often stop at the RBF kernel. The first attitude gives much better models.
+@ 16
+plain: Weighted sum, bend, weighted sum, bend. That's a neural network. To train it, ask each number: "if you were a little larger, would the error grow or fall?"
+can: write a network and its training by hand
+can: derive backpropagation
+can: check your gradients
+words: neural network, activation function, backpropagation, automatic differentiation, universal approximation
+all: Backpropagation is the chain rule with good bookkeeping.
+udl | draws what each layer does to the input, piece by piece.
+dl | is the classic reference.
+prml | explains the theory before the boom, still correct and very clear.
+d2l | builds the same thing from scratch and then with a library.
+esl | sees networks as one nonlinear regression among others.
+differ: Older books use sigmoid units and one hidden layer. Newer ones use ReLU and many. The derivation is the same.
+@ 17
+plain: A deep network is a long chain of people passing on a message. If each one speaks a little softer, nobody hears anything at the end. Most tricks in this chapter keep the volume right.
+can: choose the size of the starting weights and explain it
+can: say what normalisation and shortcuts do
+can: find out why a network doesn't learn
+words: initialisation, residual connection, dropout, weight decay, vanishing gradient, early stopping
+all: Keep signals and gradients at a constant size through all the layers.
+udl | derives the initialisation with one good picture for each step.
+dl | gives the long view on regularisation and practical methodology.
+geron | collects the tricks with code and default values.
+d2l | shows each trick in an experiment.
+differ: The books disagree about *why* batch normalisation helps, because the research does. That it helps is undisputed.
+@ 18
+plain: A cat is a cat in every corner of the picture. So use the same small detector everywhere, instead of learning a new one for each place.
+can: calculate shapes and receptive fields
+can: explain why convolution respects shifts
+can: use the idea for signals and simulations
+words: convolution, equivariance, feature, transfer learning
+all: Local patterns, shared weights, growing fields of view.
+dl | explains the motivation best: sparse connections, shared weights, equivariance.
+d2l | goes through the famous architectures in order, with code.
+udl | has the best drawings of channels, strides and upsampling.
+geron | applies them to detection and segmentation.
+differ: The older books stop before transformers for images. Today both are used: convolutions when data are scarce, attention when they are plentiful.
+@ 19
+plain: You understand this sentence because you remember its beginning. A recurrent network carries a small notebook and rewrites it at each word.
+can: unroll a network in time and train it
+can: explain why long memories are difficult, and how gates help
+can: say what state-space models do differently
+words: recurrent network, vanishing gradient, attention, token
+all: Gates protect the memory from being overwritten.
+dl | is the most thorough on long-term dependencies.
+d2l | builds RNN, LSTM and GRU from nothing.
+geron | uses them for time series, with sensible baselines.
+pml1 | connects them with attention.
+differ: Books before 2017 end with the LSTM, later ones treat it as a step towards transformers. State-space models have brought recurrence back.
+@ 20
+plain: At a round table each speaker looks around and decides whom to listen to. Everyone does so at the same time. That's attention, and stacked a few times it's a transformer.
+can: write scaled dot-product attention and explain each factor
+can: say why positions must be added
+can: estimate cost and memory
+words: attention, transformer, softmax, embedding, token, residual connection
+all: Queries, keys and values: compare, normalise, average.
+udl | has the best explanation in a book, with a drawing for each matrix.
+d2l | develops attention from kernel regression, which makes it look natural.
+geron | builds a translator with it.
+pml1 | is short and precise.
+differ: Zhang and others come from the statistics of weighted averages, Prince from the picture of routing information. Read both.
+@ 21
+plain: A molecule has no first atom. If you number its atoms differently, the answer must stay the same. Build that into the network, and it needn't be learned.
+can: write a layer that doesn't depend on the order of its inputs
+can: pass messages on a graph
+can: say which graphs such a network can't tell apart
+words: symmetry, equivariance, message passing, graph neural network, inductive bias
+all: Collect from the neighbours, combine, repeat.
+grl | is the short, clear book for exactly this.
+udl | adds good drawings and practical advice.
+pml1 | connects graph embeddings with older methods.
+pml2 | covers learning the graph itself.
+differ: Hamilton treats graphs without geometry. For atoms in space you also need rotations: section 21.5 and Chapter 36.
+@ 22
+plain: Suppose every picture were made from a few hidden knobs. A variational autoencoder learns both the machine and a way to guess the positions of the knobs.
+can: derive the evidence lower bound
+can: explain the reparameterisation trick
+can: calculate exact probabilities with a flow
+words: latent variable, ELBO, variational inference, normalising flow, generative model, KL divergence
+all: Learn to generate and to infer at the same time.
+udl | derives both models slowly and with pictures.
+pml2 | is the most complete, with many variants.
+dl | shows the older generative models from which these grew.
+prml | supplies the background: latent variables and variational bounds.
+differ: Flows give exact probabilities and restrict the network. VAEs allow any network and give a bound. Choose according to what you need.
+@ 23
+plain: Diffusion: drop ink into water and film it. Play the film backwards, and the ink gathers again. A network learns to run the film backwards.
+can: explain the game between generator and discriminator
+can: derive the training objective of a diffusion model
+can: steer the generation with a condition
+words: generative model, diffusion model, score function, flow matching, Gaussian
+all: Generation becomes easy when it is cut into many small steps.
+udl | gives the best textbook derivation of diffusion.
+pml2 | connects scores, SDEs and flows.
+geron | builds a GAN and a diffusion model you can run.
+dl | is by an inventor of the GAN, but ends before diffusion.
+differ: The field moves faster than books. Take the derivation from here, and the recipes from recent papers.
+@ 24
+plain: Cover a word in a sentence and guess it. Nobody has to label anything, and yet you learn the language.
+can: explain contrastive learning and its loss
+can: say why representations can collapse, and what prevents it
+can: judge a representation with a simple classifier
+words: self-supervised learning, contrastive learning, masked modelling, embedding, fine-tuning, mutual information
+all: The data supply their own questions.
+pml1 | orders the methods for learning with few labels.
+pml2 | asks what a good representation is.
+dmls | shows where labels come from in practice: weak supervision, active learning.
+d2l | covers pre-training for language.
+dl | explains why representations are the heart of deep learning.
+differ: Books describe the methods, but the comparison changes every year. Look at the evaluation, not at the name.
+@ 25
+plain: A dog doesn't get instructions, only a biscuit now and then. It has to work out by itself which trick earned the biscuit.
+can: write a problem as states, actions and rewards
+can: solve small problems exactly and large ones from samples
+can: derive the policy gradient
+words: reinforcement learning, Markov decision process, policy, discount factor, Q-learning, policy gradient, exploration
+all: The value of a state is the reward now plus the value of what follows.
+rl | is the book, by the founders. Read it if you do anything serious here.
+udl | gives a compact modern chapter.
+d2l | builds value iteration and Q-learning in code.
+mrt | proves convergence.
+pml2 | connects it with planning and inference.
+differ: Sutton and Barto develop ideas on small examples and leave deep networks to others. Those who start with deep RL often never learn why it's unstable.
+@ 26
+plain: A language model has read a library and learned one thing: how texts go on. Everything else, from translating to programming, is a side effect that was then trained further.
+can: explain the way from raw text to an assistant
+can: derive the preference loss of DPO
+can: say why a fluent answer can be wrong
+words: language model, token, scaling law, fine-tuning, LoRA, hallucination
+all: Predict the next token, at a large scale, and then teach manners.
+udl | explains the architecture and the training objective.
+geron | trains and samples small models.
+d2l | covers pre-training and fine-tuning step by step.
+pml2 | places autoregressive models among the other generators.
+differ: No textbook here covers the whole way from pre-training to preference learning. This chapter does, and the LLM course goes much further.
+@ 27
+plain: Why should past cases say anything about future ones? Learning theory gives an answer with a number: this many examples are enough, with this certainty.
+can: derive a guarantee for a finite class of models
+can: calculate the VC dimension of simple classes
+can: say what such bounds are good for, and what not
+words: PAC learning, sample complexity, VC dimension, concentration inequality, generalisation, inductive bias
+all: Learning needs a restricted class or a preference. Without it nothing is guaranteed.
+ssbd | is the best first book: short proofs, clear order.
+mrt | goes further and gives sharper bounds.
+esl | shows the practical side: how to estimate the error instead of bounding it.
+pml1 | needs a few pages for the main ideas.
+differ: The bounds are usually far too large as numbers. Their value lies in how they *grow*. For actual numbers use a test set.
+@ 28
+plain: By the old rules, a network with a billion parameters should learn everything by heart and understand nothing. It doesn't. This chapter collects the explanations that we have so far.
+can: derive the kernel of a very wide network
+can: explain the double descent curve
+can: say which solution gradient descent prefers
+words: neural tangent kernel, double descent, implicit bias, overfitting, generalisation
+all: The training method matters for generalisation as much as the model.
+udl | has an honest chapter on why deep learning works, open questions included.
+pml2 | summarises the Bayesian and the kernel view.
+mrt | supplies the tools: norms and margins instead of numbers of parameters.
+gpml | contains the ancestor of the idea: wide networks are Gaussian processes.
+differ: Here books agree least, because the research is open. Treat each explanation as a hypothesis with a range of validity.
+@ 29
+plain: Storks and babies are both more frequent in the country. That doesn't mean storks bring babies. When you change something, only causes count.
+can: draw a causal graph and read off what to adjust for
+can: estimate a treatment effect in three ways
+can: say when data alone can't give the answer
+words: causal graph, confounder, potential outcome, treatment effect
+all: No causes without assumptions. State them.
+causal | is written for machine learners: mechanisms, invariance, and learning from data.
+pml2 | gives a compact tour of both languages, graphs and potential outcomes.
+prml | explains the graphs themselves: conditional independence and d-separation.
+barber | treats influence diagrams, for decisions.
+differ: Statisticians prefer potential outcomes, computer scientists graphs. The two say the same thing. Graphs show the assumptions better, potential outcomes the estimates.
+@ 30
+plain: "It will rain" is worth less than "it will rain with 70 %", if the 70 % can be trusted. A good model knows when it doesn't know.
+can: separate noise from ignorance
+can: measure and repair calibration
+can: build prediction sets with a guarantee
+words: uncertainty, calibration, ensemble, conformal prediction, dropout
+all: Check the probabilities, not only the hits.
+pml2 | is the best source, from Bayesian networks to conformal prediction.
+gpml | shows the ideal case in which the uncertainty can be calculated.
+pml1 | covers calibration and decisions.
+prml | explains the Laplace approximation.
+differ: Bayesian methods promise the right uncertainty *if* the model is right. Conformal prediction promises less, but without this condition. Together they are strongest.
+@ 31
+plain: The model says "no". Why? This chapter collects ways to ask, and shows how easily one is told a nice story instead of the truth.
+can: calculate Shapley values and gradient-based explanations
+can: test whether an explanation is faithful
+can: look inside a network for concepts
+words: interpretability, Shapley value, superposition, feature, sparsity
+all: Say first *who* needs the explanation, and what for.
+pml2 | orders the field by the question behind each method.
+islp | shows the alternative: models that you can read directly.
+esl | gives the older tools: importance and partial dependence.
+udl | looks at what single units respond to.
+differ: One camp explains black boxes afterwards. The other one says: for important decisions build a model that needs no explanation (Chapter 50). Take the second one seriously.
+@ 32
+plain: A model that runs in a notebook is a prototype. Between it and a service that answers a million questions a day lies this chapter.
+can: estimate time and memory before you rent a machine
+can: split the training over several devices
+can: say what must be watched after the launch
+words: batch, distribution shift, baseline, numerical stability
+all: Most of the work, and most of the failures, lie outside the model.
+dmls | is the book for this: data, deployment, monitoring, people.
+d2l | explains hardware, parallel training and precision.
+geron | deploys a model step by step.
+dl | has a wise chapter on practical methodology.
+differ: Huyen looks from the business side, Zhang from the machine. A project needs both, and it usually fails on the first.
+@ 33
+plain: An experiment is a question to nature. This chapter is about asking it in such a way that the answer is worth something, and then telling others.
+can: choose a problem that is worth your time
+can: plan comparisons that survive a critical reader
+can: write a paper that is understood
+words: baseline, benchmark, hypothesis test, confidence interval, random seed
+all: Strong baselines, separate parts tested one by one, and honest error bars.
+dl | gives advice on how to proceed when something doesn't work.
+esl | shows how selection fools careful people.
+fes | shows validation as part of the design.
+dmls | explains how to argue for a model with those who pay for it.
+differ: Textbooks show finished results. The way to them, with its dead ends, is hardly ever described. Keep a diary.
+@ 34
+plain: A network knows no physics. You can show it many examples, punish it when it breaks a law, or build it so that it can't.
+can: solve a differential equation with a network, and say when not to
+can: learn a map from functions to functions
+can: build in conservation laws
+words: physics-informed neural network, neural operator, inductive bias, symmetry
+all: What is known should be built in, not learned.
+dl | supplies the network and its derivatives.
+gpml | shows the older way: kernels that satisfy linear equations.
+pml2 | treats simulators and inference together.
+udl | explains the architectures on which operators build.
+differ: The general books don't treat physics. This chapter compares honestly with classical solvers, which many papers avoid.
+@ 35
+plain: A quantum state of 40 spins needs a trillion numbers. A small network can store it approximately, just as a formula can describe a long table.
+can: calculate an energy by sampling
+can: lower it until the ground state appears
+can: explain natural gradients
+words: wave function, variational Monte Carlo, Monte Carlo, neural network
+all: Lower the energy, and you approach the ground state.
+prml | explains the sampling methods.
+mackay | connects them with statistical physics, where they come from.
+pml2 | treats natural gradients.
+dl | has the Boltzmann machine, the first network used in this way.
+differ: None of the books treats quantum states. The tools come from them, the use from research papers.
+@ 36
+plain: To know how a crystal moves, you need the forces on its atoms. Quantum mechanics gives them slowly, a trained model quickly. The art is to notice when the model is guessing.
+can: build a description of an atom's neighbourhood that doesn't depend on rotations
+can: train on energies and forces
+can: choose new training data where the model is unsure
+words: descriptor, equivariance, message passing, uncertainty, symmetry
+all: Local energies, exact symmetries, and data where they are needed.
+gpml | is behind the first successful potentials of this kind.
+grl | explains the message passing.
+udl | gives the networks.
+pml2 | gives active learning and uncertainty.
+differ: General books stop at graphs without geometry. For atoms the rotations decide. The ML Potentials course treats this in depth.
+@ 37
+plain: Can a machine discover a phase transition, a new particle or a law of nature? Sometimes, and then the question is what it has really seen.
+can: find a phase transition without labels
+can: estimate parameters when only a simulator exists
+can: search for a formula behind the data
+words: Monte Carlo, posterior, anomaly detection, sparsity
+all: A physical result needs an error bar and a control experiment.
+mackay | is the bridge between statistical physics and learning.
+pml2 | covers inference with simulators.
+prml | supplies mixtures, sampling and Markov models.
+esl | shows how to control many comparisons, which particle physics lives by.
+differ: Physicists demand five standard deviations, machine-learning papers often two. Remember that when you cross the border.
+@ 38
+plain: A computer can check a proof and try a million examples. Can it also have an idea? In a few cases it has pointed mathematicians in the right direction.
+can: treat a network as a differential equation
+can: use learning inside a numerical method without losing its guarantees
+can: say what counts as a discovery
+words: neural network, automatic differentiation, reinforcement learning, language model
+all: Let the machine propose, and let a proof decide.
+dl | gives the numerical side of learning.
+rl | explains the search methods behind the well-known successes.
+udl | explains the networks that guide the search.
+mml | supplies the mathematics in the other direction.
+differ: The books give tools, not this use. The examples here come from the original papers.
+@ 39
+plain: Is this molecule poisonous? Describe it by numbers, compare it with known ones, and be careful: similar molecules in the training make you look better than you are.
+can: turn a molecule into numbers in three ways
+can: train a network on molecular graphs
+can: split the data so that the test is honest
+words: descriptor, graph neural network, message passing, kernel, learning curve
+all: The way you split the data matters more than the model.
+grl | gives the networks and their theory.
+gpml | gives kernel methods, which are strong with little data.
+fes | shows feature selection with validation.
+esl | explains learning with more columns than rows.
+differ: Machine-learning books take a random split. In chemistry that's too easy. Split by scaffold or by time.
+@ 40
+plain: Instead of testing molecules, invent them. The computer will gladly invent some with a perfect score that no chemist can make.
+can: compare generators for molecules
+can: recognise when a model cheats its score
+can: describe a laboratory that plans its own experiments
+words: generative model, reward hacking, diffusion model, Bayesian optimisation, reinforcement learning
+all: A generator is only as good as the test behind it.
+grl | treats the generation of graphs.
+udl | explains the generative models.
+rl | explains goal-directed search.
+pml2 | connects design with Bayesian optimisation.
+differ: Papers report the share of valid and new molecules. Chemists ask whether one can be made. The second question counts.
+@ 41
+plain: DNA is a text of three billion letters without spaces. A convolution can learn to recognise the words that switch genes on.
+can: explain motifs as convolution filters
+can: train a model on DNA sequences
+can: avoid the usual mistakes with single-cell data
+words: convolution, single-cell data, dimensionality reduction, multiple testing
+all: Many variables, few samples: be careful with every "significant" gene.
+esl | has the chapter on high-dimensional problems, with genetic examples.
+islp | explains multiple testing gently.
+prml | supplies hidden Markov models, long the main tool for sequences.
+dl | explains the networks.
+differ: Statistics books protect you from false discoveries, deep-learning books from missing patterns. Genomics needs both.
+@ 42
+plain: A chain of amino acids folds into one shape. Relatives of the protein in other species betray which parts touch, because these change together.
+can: find contacts from related sequences
+can: explain how structure prediction works in outline
+can: judge a designed protein
+words: protein, language model, attention, masked modelling, equivariance
+all: Evolution has done the experiment. Read the results.
+prml | explains the graphical models behind coevolution.
+udl | explains attention, the core of structure prediction.
+pml2 | treats learning the structure of a graph.
+barber | is good on undirected models.
+differ: The older methods can be understood completely and the newer ones hit more often. Learn the older ones to know what the newer ones have learned.
+@ 43
+plain: A model that recognises the hospital instead of the disease can still have an excellent score. In medicine that can cost lives.
+can: frame a clinical question so that a prediction helps
+can: report results in the way that doctors accept
+can: find shortcuts and unfair errors
+words: calibration, distribution shift, confounder, treatment effect, precision, recall
+all: Test in another hospital, and ask what decision will change.
+fes | goes through a real clinical example.
+islp | covers survival data, which most clinical studies have.
+causal | separates prediction from effect.
+dmls | explains monitoring after the launch.
+udl | discusses the ethics.
+differ: Machine learning asks "how well?", medicine asks "for whom, and compared with what?" Learn to answer the second question.
+@ 44
+plain: Search, recommend, forecast: three things that you use every day. Behind all of them is the same idea: turn everything into vectors, and compare.
+can: build word vectors from counts
+can: rank documents, and measure the ranking
+can: forecast a series and beat the simple baseline
+words: embedding, retrieval, recommender system, matrix factorisation, baseline
+all: A simple baseline is surprisingly hard to beat.
+d2l | has whole chapters on word vectors and recommenders.
+pml1 | explains recommenders with probabilities.
+geron | forecasts a real series, starting with "the same as last week".
+dmls | shows what changes when the system influences its own data.
+differ: Research compares models on fixed data. A running recommender changes what people see. For that you need Chapter 53.
+@ 45
+plain: Change each pixel a little, invisibly to you, and the panda becomes a gibbon. This chapter shows how that's done, why it's possible, and what helps.
+can: write the standard attack in a few lines, for testing your own model
+can: explain why many defences only looked good
+can: prove a guarantee for a small region
+words: adversarial example, threat model, gradient, norm
+all: Say what the attacker may do, and then test with the strongest attack you know.
+dl | gives the first textbook account of adversarial training.
+pml2 | treats robustness as a kind of distribution shift.
+udl | connects it with the geometry of networks.
+ssbd | supplies the theory of the worst case.
+differ: A defence is a claim about *all* attacks. The books are more careful here than many papers.
+@ 46
+plain: A model can give away who was in its training data. Differential privacy adds just enough noise that nobody can tell whether *you* were in it.
+can: test whether a model leaks its training data
+can: explain what the parameter ε means
+can: train with a privacy guarantee
+words: differential privacy, federated learning, stochastic gradient descent, overfitting
+all: Privacy is a property of the *procedure*, not of the published table.
+ssbd | supplies stability, the idea behind it.
+mrt | proves how stability leads to generalisation.
+dmls | discusses responsibility in practice.
+mackay | gives the information-theoretic way of thinking.
+differ: None of the general books treats differential privacy in depth. The standard work is by Dwork and Roth, and it's free.
+@ 47
+plain: If you learn from the internet, somebody will write something there for you to learn. And a helper that reads your mail can also be spoken to by the sender.
+can: describe the attack surface of a training pipeline
+can: explain why instructions in data are dangerous
+can: plan a test of your own system
+words: poisoning, backdoor, prompt injection, threat model, language model
+all: Data are an input from strangers. Treat them like one.
+dmls | explains where data come from and who can touch them.
+udl | discusses the responsibility of the developers.
+pml2 | covers robust estimation, the statistical defence.
+esl | explains outliers and robust losses.
+differ: Classical robustness assumes accidents, security assumes intent. An intelligent opponent finds the one case that you forgot.
+@ 48
+plain: If one mail in a million is dangerous, even a detector that is right in 99.9 % of all cases raises a thousand false alarms for each hit.
+can: calculate with base rates
+can: evaluate a detector over time
+can: say why the analyst, not the model, is the bottleneck
+words: anomaly detection, precision, recall, distribution shift, data leakage
+all: Train on the past, test on the future.
+dmls | explains drift and monitoring.
+fes | shows how leakage creeps into the features.
+geron | gives the standard tools for detection.
+islp | explains Bayes' theorem and the base rate on simple examples.
+differ: Textbook data stand still, attackers don't. A result without a date is worth little here.
+@ 49
+plain: Now you build something that nobody has built before. Twelve proposals, each with a claim that can fail.
+can: turn an idea into a claim that can be tested
+can: organise a project of several months
+can: report results that others can repeat
+words: baseline, benchmark, random seed, confidence interval
+all: One clear claim, a strong baseline, and everything reproducible.
+geron | shows a complete project on a small scale.
+dmls | helps with planning and with people.
+esl | is the reference for honest evaluation.
+dl | has the best advice for when nothing works.
+differ: The books end where research begins. Use them for the methods, and the capstones for the questions.
+@ 50
+plain: Bend a thin strip of wood around some nails, and it finds the smoothest curve by itself. Draughtsmen called the strip a spline. Add several such curves, one per variable, and you have a model that everyone can read.
+can: fit a smooth curve and let the data choose the smoothness
+can: explain "effective degrees of freedom"
+can: build an additive model and show its curves
+words: spline, regularisation, cross-validation, basis function, interpretability
+all: Fit the data, but pay for every bend.
+esl | is the source for smoothing splines, local regression and additive models.
+islp | explains the same in a chapter without proofs.
+gpml | shows that a smoothing spline is a Gaussian process.
+fes | uses splines to prepare columns for other models.
+pml1 | covers local averages and splines briefly.
+differ: *ESL* derives, *ISLP* applies. The Bayesian view gives error bands for free.
+@ 51
+plain: Half of the light bulbs in the test are still burning. You know only that they last longer than today, and that is information, too. The second half of the chapter is about another trap: whoever asks a thousand questions gets a few "yes" by chance.
+can: draw a survival curve from incomplete data
+can: estimate how a property changes a risk
+can: correct for many tests
+words: censoring, survival function, hypothesis test, multiple testing, false discovery rate, likelihood
+all: Use what you know, and count how often you asked.
+islp | is the only general book here with chapters on both topics, and they're excellent.
+esl | explains the false discovery rate for genetic data.
+fes | warns against testing many columns one by one.
+pml1 | gives the background on tests and their critics.
+differ: *ISLP* teaches the classical methods. Modern work replaces the linear part by networks, but the likelihood stays the same.
+@ 52
+plain: You hear footsteps in the flat above and guess which room your neighbour is in. Each step corrects your guess, and what you know about people (they don't walk through walls) helps between the steps.
+can: follow something hidden through time
+can: weigh prediction against measurement
+can: choose between HMM, Kalman filter and particles
+words: hidden Markov model, Kalman filter, particle filter, latent variable, EM algorithm, Bayes' theorem
+all: Predict, correct, repeat.
+prml | treats HMM, Kalman and particle filters in one chapter with one notation.
+pml2 | is the most complete, in several chapters.
+barber | derives all of them from message passing on graphs.
+dl | explains the way from here to recurrent networks.
+differ: Engineers know the Kalman filter as control theory, computer scientists the HMM as an automaton. Bishop shows that they are one model.
+@ 53
+plain: You are in a strange town for a month. Do you go to the good restaurant again, or try a new one? If you never try, you miss the best one. If you always try, you eat badly.
+can: guarantee a result without assumptions about the data
+can: balance exploring and using
+can: judge a new rule with old data
+words: regret, bandit problem, exploration, policy, gradient descent
+all: Compare yourself with the best fixed choice, and make the difference small.
+ssbd | has the clearest chapter on online learning.
+mrt | gives all the proofs, and the connection with games.
+rl | begins with bandits, as the simplest case of learning by trial.
+pml2 | treats bandits and Bayesian optimisation as decisions under uncertainty.
+dmls | shows bandits as a replacement for A/B tests.
+differ: The theory allows an enemy, the practice assumes a stable world. Real websites lie in between.
+@ 54
+plain: Real data look like a drawer that several people have tidied up at different times. Before you train anything, you have to open it, sort it, and ask why some things are missing.
+can: treat missing values according to their cause
+can: use categories with thousands of levels without fooling yourself
+can: decide with costs instead of 50 %
+words: imputation, data leakage, feature, anomaly detection, cross-validation, calibration
+all: Everything that is learned from data belongs inside the validation.
+fes | is the book for this subject, and it's free.
+geron | shows the whole pipeline on one example.
+dmls | adds labels, sampling and rare classes in practice.
+esl | explains association rules and what they lack.
+pml1 | treats missing values and imputation with probabilities.
+differ: Kuhn and Johnson test every step by resampling. Practitioners often trust rules of thumb. When in doubt, test.

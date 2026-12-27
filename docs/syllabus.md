@@ -2,7 +2,7 @@
 
 Course website: [https://gokaran-shukla.github.io/ml-full-course/](https://gokaran-shukla.github.io/ml-full-course/)
 
-This course runs from "I can write a Python loop" to "I can find an open problem, attack it, and publish the result in a top venue". It has **49 chapters in 11 parts** plus three appendices. Every chapter follows the same template, described in [How to use this course](how-to-use.md):
+This course runs from "I can write a Python loop" to "I can find an open problem, attack it, and publish the result in a top venue". It has **54 chapters in 12 parts** plus three appendices. Every chapter follows the same template, described in [How to use this course](how-to-use.md):
 
 1. learning outcomes and prerequisites,
 2. theory with **complete, line-by-line derivations**,
@@ -134,6 +134,19 @@ Part I  Foundations (1–6) ──► Part II Classical ML (7–15) ──► Pa
 | 49 | Capstone research projects | Twelve research-grade projects across tracks, each with a problem statement, milestones, evaluation protocol and a target venue |
 
 ---
+
+
+## Part XII — More from the books
+
+These chapters fill the gaps that appeared when the course was compared, chapter by chapter, with twenty standard books. They need Parts I and II, and can be read in any order.
+
+| Ch. | Title | Core content |
+|---|---|---|
+| 50 | Smooth curves and additive models | Regression splines, smoothing splines (optimality proved), effective degrees of freedom, GCV, local regression, GAMs, backfitting |
+| 51 | Survival analysis and multiple testing | Censoring, hazard, Kaplan–Meier, Cox regression, concordance, Bonferroni, Holm (proved), Benjamini–Hochberg |
+| 52 | Hidden states over time | Hidden Markov models, forward–backward, Viterbi, Baum–Welch, Kalman filter and smoother (derived), particle filters |
+| 53 | Online learning and bandits | Regret, exponential weights (proved), online gradient descent (proved), UCB, Thompson sampling, contextual bandits, off-policy evaluation |
+| 54 | Working with real data | Missing values, multiple imputation, target encoding, rare classes and costs, isolation forests, association rules |
 
 ## Suggested learning paths
 
